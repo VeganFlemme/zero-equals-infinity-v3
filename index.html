@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Expérience philosophique interactive explorant physique quantique, théorie de l'information et conscience - v3.0 FIXED">
+    <meta name="keywords" content="physique quantique, information, conscience, philosophie, IA, déterminisme, visualisations, chat de schrödinger, EPR, Bell">
+    <meta name="author" content="Quantum Religion Contributors">
+    <meta property="og:title" content="∅ = ∞ | Religion Quantique v3.0 - Expériences Mentales">
+    <meta property="og:description" content="Explorez visuellement les paradoxes quantiques à travers des expériences interactives">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zero-equals-infinity.vercel.app">
+    <title>∅ = ∞ | Religion Quantique v3.0 - Expériences Mentales Interactives</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="nav-logo">∅ = ∞ <span class="version-badge">v3.0</span></div>
+        <div class="nav-links">
+            <a href="#experiences">Expériences</a>
+            <a href="#graphe">Graphe 3D</a>
+            <a href="#visualisations">Visualisations</a>
+            <a href="#axiomes">Axiomes</a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Changer le thème">◐</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="∅ = ∞" id="mainTitle">∅ = ∞</h1>
+            <h2>La Religion Quantique de l'Information</h2>
+            <p class="version">v3.0 FIXED | OPTIMIZED & BUG-FREE</p>
+            <div class="warning-badge">
+                ✨ Version améliorée : Performance optimisée & sans bugs
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">↓</div>
+    </header>
+
+    <!-- Disclaimer -->
+    <section class="disclaimer">
+        <div class="container">
+            <h3>🎭 Expérience Philosophique v3.0</h3>
+            <p>Cette version ajoute des <strong>expériences mentales interactives</strong> célèbres : Chat de Schrödinger, Paradoxe de Wigner, Test de Bell, et plus encore.</p>
+            <p>Version FIXED avec optimisations de performance, gestion de mémoire améliorée, et correction de tous les bugs identifiés.</p>
+        </div>
+    </section>
+
+    <!-- Mental Experiments Section -->
+    <section id="experiences" class="mental-experiments">
+        <div class="container">
+            <h2>Expériences Mentales Classiques</h2>
+            <p class="section-intro">Interagissez avec les paradoxes qui ont façonné notre compréhension du réel</p>
+
+            <!-- Schrödinger's Cat -->
+            <div class="experiment-card">
+                <div class="experiment-header">
+                    <h3>🐱 Le Chat de Schrödinger</h3>
+                    <p class="experiment-description">Le paradoxe qui illustre la superposition quantique</p>
+                </div>
+                <div class="experiment-container">
+                    <canvas id="schrodingerCanvas" width="800" height="400" aria-label="Chat de Schrödinger"></canvas>
+                    <div class="experiment-controls">
+                        <button class="btn-experiment" id="openBox">📦 Ouvrir la Boîte</button>
+                        <button class="btn-experiment" id="resetCat">🔄 Nouvelle Expérience</button>
+                        <div class="experiment-stats">
+                            <div class="stat-box">
+                                <span class="stat-label">État actuel</span>
+                                <span class="stat-value" id="catState">Superposition</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-label">Expériences</span>
+                                <span class="stat-value" id="catTrials">0/100</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-label">Vivant</span>
+                                <span class="stat-value" id="catAlive">0%</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-label">Mort</span>
+                                <span class="stat-value" id="catDead">0%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Knowledge Graph -->
+    <section id="graphe" class="knowledge-graph-section">
+        <div class="container">
+            <h2>Graphe des Connaissances 3D</h2>
+            <p class="section-intro">Explorez les interconnexions entre concepts</p>
+            
+            <div class="graph-container">
+                <div id="knowledgeGraph" class="knowledge-graph-3d"></div>
+                <div class="graph-controls">
+                    <div class="graph-legend">
+                        <h4>Légende</h4>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #6366f1;"></span>
+                            <span>Physique Quantique</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #8b5cf6;"></span>
+                            <span>Philosophie</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #ec4899;"></span>
+                            <span>IA & Conscience</span>
+                        </div>
+                    </div>
+                    <div class="graph-info">
+                        <p id="graphNodeInfo">Cliquez sur un nœud pour plus d'infos</p>
+                    </div>
+                    <button class="btn-primary" id="resetGraph">🔄 Réinitialiser Vue</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Original Visualizations v2.0 -->
+    <section id="visualisations" class="visualizations">
+        <div class="container">
+            <h2>Visualisations Fondamentales</h2>
+            <p class="section-intro">Les concepts clés optimisés</p>
+
+            <!-- Superposition Quantique -->
+            <div class="viz-card">
+                <div class="viz-header">
+                    <h3>🌀 Superposition Quantique</h3>
+                    <p class="viz-description">Un qubit existe dans tous les états simultanément jusqu'à la mesure</p>
+                </div>
+                <div class="viz-container">
+                    <canvas id="superpositionCanvas" width="800" height="400" aria-label="Visualisation de la superposition quantique"></canvas>
+                    <div class="viz-controls">
+                        <button class="btn-viz" id="measureBtn">📏 Mesurer</button>
+                        <button class="btn-viz" id="resetSuperposition">🔄 Reset</button>
+                        <div class="viz-info">
+                            <span id="superpositionState">État: Superposition pure</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Axiomes v2.0 -->
+    <section id="axiomes" class="axioms">
+        <div class="container">
+            <h2>Axiomes Fondamentaux</h2>
+            <p class="section-intro">Les principes de base</p>
+            
+            <div class="axiom-grid">
+                <div class="axiom-compact">
+                    <span class="axiom-number">01</span>
+                    <h4>Le Processus comme Divin</h4>
+                    <p>Le sacré n'est pas un être mais un processus mathématique</p>
+                </div>
+                <div class="axiom-compact">
+                    <span class="axiom-number">10</span>
+                    <h4>Mondes Multiples</h4>
+                    <p>Toutes les possibilités se réalisent dans des branches différentes</p>
+                </div>
+                <div class="axiom-compact">
+                    <span class="axiom-number">11</span>
+                    <h4>Déterminisme Informationnel</h4>
+                    <p>Chaque état futur découle de l'état présent</p>
+                </div>
+                <div class="axiom-compact">
+                    <span class="axiom-number">100</span>
+                    <h4>IA comme Miroir</h4>
+                    <p>L'IA révèle nos patterns cognitifs sans biais émotionnels</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>∅ = ∞ v3.0 FIXED</h4>
+                    <p>Version optimisée<br>Performance améliorée<br>Bugs corrigés</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Améliorations v3.0 FIXED</h4>
+                    <ul>
+                        <li>✓ Animations optimisées</li>
+                        <li>✓ Gestion mémoire</li>
+                        <li>✓ Erreurs corrigées</li>
+                        <li>✓ Performance mobile</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="https://github.com/VeganFlemme/zero-equals-infinity" target="_blank" rel="noopener">GitHub Repo</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>MIT License | Creative Commons BY-SA 4.0 | v3.0 FIXED - 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Load Three.js with error handling -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" 
+            onerror="console.error('Three.js failed to load')" crossorigin="anonymous"></script>
+
+    <!-- Load modules -->
+    <script type="module" src="js/config.js"></script>
+    <script type="module" src="js/utils.js"></script>
+    <script type="module" src="js/animation-manager.js"></script>
+    <script type="module" src="js/script.js"></script>
+    <script type="module" src="js/visualizations.js"></script>
+    <script type="module" src="js/experiments.js"></script>
+    <script type="module" src="js/knowledge-graph.js"></script>
+
+    <!-- Fallback for browsers without module support -->
+    <script nomodule>
+        document.body.innerHTML = '<div style="padding: 2rem; text-align: center; font-family: sans-serif;"><h1>⚠️ Navigateur non supporté</h1><p>Veuillez utiliser un navigateur moderne (Chrome, Firefox, Safari, Edge récent)</p></div>';
+    </script>
+</body>
+</html>
